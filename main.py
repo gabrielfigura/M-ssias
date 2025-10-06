@@ -1,7 +1,3 @@
-#!/usr/bin/env python3
-# main.py — Messias Bac Bo (real-time scraping, todas as estratégias, gale até 2, stats 24h, delete msgs)
-# Recomendado: pip install requests beautifulsoup4 lxml
-
 import time
 import requests
 import json
